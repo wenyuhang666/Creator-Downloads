@@ -2,26 +2,30 @@
 
 [体验写作界面](https://wenyuhang666.github.io/Creator-Downloads/) · [所有版本](https://github.com/wenyuhang666/Creator-Downloads/releases)
 
-Creator 可以在 Windows 本机离线写作、回看修订、整理人物与伏笔。无需注册。在线 AI 默认关闭。
+## Windows x64 艺术预览版 0.3.6
 
-## Windows x64 试用版 0.3.5
+[下载 ZIP（42.4 MiB）](https://github.com/wenyuhang666/Creator-Downloads/releases/download/v0.3.6/Creator-0.3.6-Windows-x64.zip) · [下载 SHA-256 校验文件](https://github.com/wenyuhang666/Creator-Downloads/releases/download/v0.3.6/Creator-0.3.6-Windows-x64.zip.sha256)
 
-[下载 ZIP（42.3 MiB）](https://github.com/wenyuhang666/Creator-Downloads/releases/download/v0.3.5/Creator-0.3.5-Windows-x64.zip) · [下载 SHA-256 校验文件](https://github.com/wenyuhang666/Creator-Downloads/releases/download/v0.3.5/Creator-0.3.5-Windows-x64.zip.sha256)
+Creator 0.3.6 是 Windows x64 本地写作预览版。基础写作可离线使用，无需注册。在线 AI 默认关闭，使用时需自行配置模型密钥，服务商可能按用量收费。
 
-- 在全书画布里直接查看待回收的伏笔。按物品名、人物名或当前持有人查状态，再沿记录回看原文。
-- 书库备份页展示最近备份的时间、类型和自动备份进度。
-- 整本 TXT 预览分章，也可用分章稿带走章名、空章与正文。
-- 在目录中调整章序，原有修订和出处随章节保留。
-- 写作时可选浅色、暖纸、深色或跟随系统。按 Esc 退出专注写作。
+## 这次更新
 
-试用版尚未进行代码签名。请核对来源和 ZIP 校验值。解压后双击 Creator.exe，建议使用装有 Edge 或 Chrome 的电脑。遇到系统安全提示请先暂停并核实来源。
+- 日间和月夜书架，目录用书签标出当前章。点正文上方的章名可直接改名，按 Enter 保存。
+- 点「设置 → 写作排版」试选宋体、黑体或楷体，调整字号和行距。专注模式也能从调色盘进入。排版只改变本机显示。
+- 按 Ctrl+K 搜章名或序号。点左下角字数查看段落统计，或为本次写作设置每章目标。
+- 画布在窗口缩小时自动适配。快速添加大纲场景后，切换到概要输入框可直接继续输入。
+- AI 助手发送前可检查资料范围，收到建议后可以对照原文。相同请求在满足复用条件时可直接使用原结果，减少重复调用。
 
-**升级前先在旧版书架做整库备份，保存到其他磁盘，再退出旧版。** 不同版本共用同一 Windows 账户的书库。不要同时运行新旧版本。请用副本试写。
+## 安装与升级
+
+下载 ZIP 和同名 .sha256 文件，核对 SHA-256 后解压，双击 Creator.exe。建议使用已安装 Edge 或 Chrome 的 Windows 电脑。本版未进行代码签名，遇到系统安全提示请暂停并核实来源。
+
+**旧版用户请先在书架做整库备份，保留异盘副本，退出旧版再启动新版。** 同一 Windows 账户的不同版本共用书库。请先用副本试写，勿把试用版作为唯一副本。
 
 ZIP SHA-256
 
 ```text
-82299a0494d66765ace0346acb88f31e5ee6189abd851f3331ff370905d371d2
+90cf702752bcc08d29e5ad9e8d84262567faf5d243e44688a4db8a55aba170e3
 ```
 
 此仓库用于分发官网页面与试用版。包内使用说明和 Notices 目录提供操作指引、第三方许可与运行时重新构建说明。
