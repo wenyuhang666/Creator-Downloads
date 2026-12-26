@@ -4,10 +4,12 @@
 
 Creator 可以在 Windows 本机离线写作、回看修订、整理人物与伏笔。无需注册。在线 AI 默认关闭。
 
-## Windows x64 试用版 0.3.4
+## Windows x64 试用版 0.3.5
 
-[下载 ZIP（42.3 MiB）](https://github.com/wenyuhang666/Creator-Downloads/releases/download/v0.3.4/Creator-0.3.4-Windows-x64.zip) · [下载 SHA-256 校验文件](https://github.com/wenyuhang666/Creator-Downloads/releases/download/v0.3.4/Creator-0.3.4-Windows-x64.zip.sha256)
+[下载 ZIP（42.3 MiB）](https://github.com/wenyuhang666/Creator-Downloads/releases/download/v0.3.5/Creator-0.3.5-Windows-x64.zip) · [下载 SHA-256 校验文件](https://github.com/wenyuhang666/Creator-Downloads/releases/download/v0.3.5/Creator-0.3.5-Windows-x64.zip.sha256)
 
+- 在全书画布里直接查看待回收的伏笔。按物品名、人物名或当前持有人查状态，再沿记录回看原文。
+- 书库备份页展示最近备份的时间、类型和自动备份进度。
 - 整本 TXT 预览分章，也可用分章稿带走章名、空章与正文。
 - 在目录中调整章序，原有修订和出处随章节保留。
 - 写作时可选浅色、暖纸、深色或跟随系统。按 Esc 退出专注写作。
@@ -19,7 +21,7 @@ Creator 可以在 Windows 本机离线写作、回看修订、整理人物与伏
 ZIP SHA-256
 
 ```text
-81c12fcce1d1eee8ff86de69db180f4f37abfd85d049d9bce576193a892e6100
+82299a0494d66765ace0346acb88f31e5ee6189abd851f3331ff370905d371d2
 ```
 
 此仓库用于分发官网页面与试用版。包内使用说明和 Notices 目录提供操作指引、第三方许可与运行时重新构建说明。
