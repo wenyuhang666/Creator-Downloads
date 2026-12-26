@@ -25,6 +25,8 @@ if [[ "$#" -eq 1 ]]; then
   esac
 fi
 echo "Running on $(uname -m) / macOS $(sw_vers -productVersion)"
+LC_ALL=C /bin/df -kP "$TMPDIR"
+bun -e 'import {statfsSync} from "node:fs"; import {macDiskSpace} from "./macos/disk-space.ts"; const dir=process.env.TMPDIR; for (const lookup of [statfsSync,macDiskSpace]) {const {bavail,bsize}=lookup(dir); console.log(lookup.name, "available bytes", bavail*bsize)}'
 node macos/smoke.mjs "$bin/Creator"
 # LaunchServices smoke belongs only on a disposable GitHub-hosted Mac.
 # No test on a developer's machine should open the owner's actual library.

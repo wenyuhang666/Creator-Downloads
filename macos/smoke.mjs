@@ -72,6 +72,12 @@ async function exercise(page, home, api, reopen) {
     stage = "list manual backup"
     backup = (await api("library/safety")).items.find((item) => item.kind === "manual")?.id
     assert.ok(backup && backup === created.id)
+    stage = "trial restore"
+    await until(async () => !(await api("library/safety")).busy)
+    const trial = await api(`library/safety/inspect/${backup}`, "POST")
+    assert.equal(trial.projects, 1)
+    assert.equal(trial.chapters, 2)
+    assert.ok(trial.revisions >= 3)
   } else {
     await editor.filter({ hasText: continuation }).waitFor()
     stage = "read saved manuscript and backup"

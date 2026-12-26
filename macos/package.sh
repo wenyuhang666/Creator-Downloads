@@ -10,7 +10,9 @@ app=volume/Creator.app
 bin="$app/Contents/MacOS"
 res="$app/Contents/Resources"
 mkdir -p "$bin" "$res/Notices" output
-unzip -p "$sourcezip" Notices/Creator.mjs.txt > Creator.mjs
+unzip -p "$sourcezip" Notices/Creator.mjs.txt > Creator-base.mjs
+node macos/adapt.mjs
+bun build --no-env-file --target=bun --outfile=Creator.mjs Creator-input.mjs
 cp Creator.mjs "$res/Notices/Creator.mjs.txt"
 for f in Bun-LICENSE.md Frontend-LICENSES.md; do
   unzip -p "$sourcezip" "Notices/$f" > "$res/Notices/$f"

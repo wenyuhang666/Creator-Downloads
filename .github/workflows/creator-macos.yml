@@ -8,10 +8,9 @@ on:
       - macos/**
 permissions:
   contents: read
-  actions: read
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: macos-15-intel
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
@@ -20,13 +19,12 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - uses: actions/download-artifact@v4
+      - uses: oven-sh/setup-bun@v2
         with:
-          name: macOS-universal
-          path: output
-          run-id: 51927687070
-          github-token: ${{ github.token }}
-      - run: echo "8217de541fc13c880274b5570de96561e8d26e42f7fb129c1b9a91e3cb13e5e3  output/Creator-0.4.4-macOS-Universal.dmg" | sha256sum -c -
+          bun-version: 1.3.10
+      - run: npm install --no-save --no-audit --no-fund sharp@0.34.5
+      - run: bash macos/package.sh
+      - run: bun -e 'import {macDiskSpace} from "./macos/disk-space.ts"; console.log(macDiskSpace(process.env.TMPDIR))'
       - uses: actions/upload-artifact@v4
         with:
           name: macOS-universal
@@ -39,7 +37,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        system: [macos-26, macos-15-intel]
+        system: [macos-latest, macos-15-intel]
     runs-on: ${{ matrix.system }}
     timeout-minutes: 12
     steps:
