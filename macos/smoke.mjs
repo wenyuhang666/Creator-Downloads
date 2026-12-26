@@ -1,7 +1,7 @@
 // node macos/smoke.mjs Creator.app/Contents/MacOS/Creator
 // Exercise the packaged app in a disposable library. Never print private URLs or driver errors.
 import assert from "node:assert/strict"
-import { spawn } from "node:child_process"
+import { spawn, spawnSync } from "node:child_process"
 import { existsSync } from "node:fs"
 import { mkdtemp, readFile, realpath, rm, unlink, writeFile } from "node:fs/promises"
 import { tmpdir } from "node:os"
@@ -67,9 +67,11 @@ async function exercise(page, home, api, reopen) {
     const { fonts } = await api("desktop/fonts")
     assert.ok(Array.isArray(fonts) && fonts.some((font) => typeof font === "string" && font.trim()))
     stage = "manual backup"
-    await api("library/safety/create", "POST")
+    await until(async () => !(await api("library/safety")).busy)
+    const created = await api("library/safety/create", "POST")
+    stage = "list manual backup"
     backup = (await api("library/safety")).items.find((item) => item.kind === "manual")?.id
-    assert.ok(backup)
+    assert.ok(backup && backup === created.id)
   } else {
     await editor.filter({ hasText: continuation }).waitFor()
     stage = "read saved manuscript and backup"
@@ -107,7 +109,11 @@ async function run(browser, executable, dir, reopen) {
         redirect: "error",
         signal: AbortSignal.timeout(60000),
       })
-      assert.ok(response.ok)
+      if (!response.ok) {
+        const code = (await response.json()).error?.code
+        console.error("HTTP", response.status, /^[A-Z_]+$/.test(code) ? code : "unknown")
+        throw new Error()
+      }
       return response.json()
     }
     context = await browser.newContext({
@@ -127,7 +133,13 @@ async function run(browser, executable, dir, reopen) {
     context.on("weberror", () => {
       failed = true
     })
-    await exercise(await context.newPage(), home, api, reopen)
+    try {
+      await exercise(await context.newPage(), home, api, reopen)
+    } catch (error) {
+      if (stage === "manual backup") await diagnoseBackup(executable, dir)
+      throw error
+    }
+    stage = "unexpected browser exception or external request"
     assert.ok(!failed)
     stage = "clean shutdown"
   } finally {
@@ -136,6 +148,46 @@ async function run(browser, executable, dir, reopen) {
     const code = await Promise.race([closed, delay(30000, "timeout", { ref: false })])
     if (code === "timeout") child.kill("SIGKILL")
     assert.equal(code, 0)
+  }
+}
+
+// Only used on a failed test with synthetic data. Replay the worker in
+// isolation to distinguish a launcher failure from a SQLite or disk error.
+async function diagnoseBackup(executable, dir) {
+  const job = crypto.randomUUID()
+  const task = { action: "write", token: crypto.randomUUID() }
+  const options = {
+    env: { ...process.env, CREATOR_BACKUP_JOB: JSON.stringify({ job, task }) },
+    encoding: "utf8",
+    timeout: 25000,
+  }
+  const native = spawnSync(executable + "-" + process.arch, ["--test-backup-task", dir], options)
+  console.error("isolated worker exit", native.status)
+  const result = join(dir, "Backups", "Staging", job + ".result")
+  if (existsSync(result)) {
+    const report = JSON.parse(await readFile(result, "utf8"))
+    console.error("worker result", report.error?.code ?? "ok")
+    if (!report.error) return
+    await unlink(result)
+  }
+  const src = await readFile(
+    join(dirname(executable), "../Resources/Notices/Creator.mjs.txt"),
+    "utf8",
+  )
+  const path = join(dir, "diagnose.mjs")
+  await writeFile(
+    path,
+    src.replace(
+      /(function runSafetyWorker\(base\)[\s\S]*?catch \()(\w+)(\) \{)/,
+      "$1$2$3throw $2;",
+    ),
+    { flag: "wx" },
+  )
+  const diagnostic = spawnSync("bun", [path, "--test-backup-task", dir], options)
+  console.error("isolated source worker exit", diagnostic.status)
+  for (const line of (diagnostic.stderr || "").split("\n")) {
+    if (/^(SQLiteError|error:|\s+at \w+)/.test(line) && !line.includes("window="))
+      console.error(line.slice(0, 140))
   }
 }
 

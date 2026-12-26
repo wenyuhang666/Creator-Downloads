@@ -8,9 +8,10 @@ on:
       - macos/**
 permissions:
   contents: read
+  actions: read
 jobs:
   build:
-    runs-on: macos-26
+    runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
@@ -19,11 +20,13 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - uses: oven-sh/setup-bun@v2
+      - uses: actions/download-artifact@v4
         with:
-          bun-version: 1.3.10
-      - run: npm install --no-save --no-audit --no-fund sharp@0.34.5
-      - run: bash macos/package.sh
+          name: macOS-universal
+          path: output
+          run-id: 51927687070
+          github-token: ${{ github.token }}
+      - run: echo "8217de541fc13c880274b5570de96561e8d26e42f7fb129c1b9a91e3cb13e5e3  output/Creator-0.4.4-macOS-Universal.dmg" | sha256sum -c -
       - uses: actions/upload-artifact@v4
         with:
           name: macOS-universal
@@ -51,5 +54,8 @@ jobs:
           name: macOS-universal
           path: output
       - run: npm install --no-save --no-audit --no-fund playwright@1.56.1
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.3.10
       - run: npx --no-install playwright install webkit
       - run: bash macos/verify.sh "${{ matrix.system }}"
