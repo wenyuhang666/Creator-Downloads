@@ -2,17 +2,28 @@
 
 [官网与实机截图](https://wenyuhang666.github.io/Creator-Downloads/) · [免费素材包](https://wenyuhang666.github.io/Creator-Downloads/#materials) · [所有版本](https://github.com/wenyuhang666/Creator-Downloads/releases)
 
-## Windows x64 预览版 0.4.3
+| 系统 | 下载 | SHA-256 |
+| --- | --- | --- |
+| Windows x64 | [0.4.5 ZIP](https://github.com/wenyuhang666/Creator-Downloads/releases/download/v0.4.5/Creator-0.4.5-Windows-x64.zip) | [校验文件](https://github.com/wenyuhang666/Creator-Downloads/releases/download/v0.4.5/Creator-0.4.5-Windows-x64.zip.sha256) |
+| macOS 15 及以上，Apple 芯片与 Intel | [0.4.4 通用 DMG](https://github.com/wenyuhang666/Creator-Downloads/releases/download/v0.4.4/Creator-0.4.4-macOS-Universal.dmg) | [校验文件](https://github.com/wenyuhang666/Creator-Downloads/releases/download/v0.4.4/Creator-0.4.4-macOS-Universal.dmg.sha256) |
 
-[下载 ZIP（42.5 MiB）](https://github.com/wenyuhang666/Creator-Downloads/releases/download/v0.4.3/Creator-0.4.3-Windows-x64.zip) · [校验文件](https://github.com/wenyuhang666/Creator-Downloads/releases/download/v0.4.3/Creator-0.4.3-Windows-x64.zip.sha256)
+### Windows 0.4.5 · 邮件反馈
 
-### 开始写作
+在书架点「使用帮助」→「邮件反馈」，打开预填版本号和问题模板的邮件草稿。没有默认邮件客户端时，点「复制地址」和「复制模板」，在自己的邮箱写给 feedback@inftylink.com。应用不会自动发信或附上正文。请先核对内容，勿附上书稿、书库备份、密钥或密码。
 
-Windows x64 预览版，未签名。下载 `Creator-0.4.3-Windows-x64.zip`，核对校验值后完整解压，双击 `Creator.exe`。推荐使用装有 Edge 或 Chrome 的电脑。第一次使用请先用几段样文练习保存和恢复。压缩包里有《开始使用》和《使用说明》，书架上的「使用帮助」也能离线查看。
+Mac 用户请下载 [0.4.4 通用版](https://github.com/wenyuhang666/Creator-Downloads/releases/tag/v0.4.4)，支持 macOS 15 及以上的 Apple 芯片与 Intel 机型，未经 Apple 公证。Mac 版可手动写信至同一邮箱。
+
+### 把旧稿带到 Creator
+
+在书架点「导入书稿」，选择或拖入 TXT、Markdown、.creatorbook，或粘贴 Word、WPS 里的文字。整本书可预览分章，多选文本按文件名自然排序、一份一章。核对书名和章节后确认，新建独立作品并打开第一章。原稿和已有作品都会保留。导入完全在本机完成，单次文件和提交数据分别上限 32 MiB，最多 5,000 章。
+
+### Windows 安装
+
+Windows x64 预览版，未签名。下载 `Creator-0.4.5-Windows-x64.zip`，核对校验值后完整解压，双击 `Creator.exe`。推荐使用装有 Edge 或 Chrome 的电脑。第一次使用请先用几段样文练习保存和恢复。压缩包里有《开始使用》和《使用说明》，书架上的「使用帮助」也能离线查看。
 
 **从旧版升级前**，先保存正文，在「书架 → 书库备份」中点「立即备份」，再点「下载所选备份」。在另一块磁盘留一份，完全退出旧版后再打开新版。各版本共用本机书库，请避免同时或交替运行。备份为明文，请妥善保管。
 
-### 这一版的变化
+### 继续写作
 
 - 新建作品、改书名及删除确认都在应用里完成。输入暂定书名，按回车提交或 Esc 取消。
 - 「背景」提供素纸、水墨、摇滚和纯色。可选行间横线、页边格线。呼吸动效可以关闭、只在停笔时开启，或始终开启。系统减弱动效时保持静止。
@@ -21,6 +32,12 @@ Windows x64 预览版，未签名。下载 `Creator-0.4.3-Windows-x64.zip`，核
 
 无需注册即可离线写作。AI 默认关闭，启用前请核对将发送的文字、服务商和费用。若保存失败，请先保留窗口，将未保存内容另存到本机，再按帮助说明处理。
 
-ZIP SHA-256 为 `3d01507620a2b7285af864323d03dc23bcf1e9c5d787d3d7c435952938217cec`。
+ZIP SHA-256 为 `d5f666068c17b6bfaead0366e652fa876a629d29613504f311b2d4ed5a07df8f`。
 
-此仓库分发官网页面与桌面预览版。第三方许可与运行时重新构建说明见压缩包的 `Notices` 目录。
+### 安装 Mac 版
+
+打开 DMG，将 Creator 拖进「应用程序」，推出磁盘映像后再启动。Safari 打开本机书架。此预览版未使用 Developer ID 签名，未经 Apple 公证。遇到安全警告请暂停并核对来源，参阅 [Apple 说明](https://support.apple.com/zh-cn/102445)。
+
+DMG SHA-256 为 `95a12783d1cd33b91a233a60037f2c27cb8b049b1b2959505e353bc7dc63e4f7`。
+
+本仓库提供官网、桌面发行包与 macOS 打包脚本。应用构建代码、第三方许可和运行时重建说明在 ZIP 的 Notices 或 Creator.app/Contents/Resources/Notices 内。

@@ -132,14 +132,24 @@ figcaption {font-size:13px;color:#3c554b;gap:8px;padding-top:13px}
 .volume p {max-width:26em;line-height:1.8}
 .volume strong {display:inline-flex;align-items:center;gap:8px;padding-block:10px 2px;font-size:15px;color:var(--ink)}
 .volume strong span {font-size:20px;line-height:1}
-.volume:hover strong,.history:hover {text-decoration:underline;text-underline-offset:5px}
+.volume:hover strong,.history:hover,.feedback-jump:hover {text-decoration:underline;text-underline-offset:5px}
 .release {background:#eaf0e9}
 .split {display:grid;grid-template-columns: .8fr 1.2fr;gap:7%}
 .release h2 {margin:10px 0 14px}
 .release .eyebrow {color:var(--ink);font-size:14px}
+.release .releases {letter-spacing:.03em;gap:10px}
 .release .download {margin-top:29px}
+.platforms {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:420px}
+.platforms .download {flex-direction:column;gap:4px;padding:12px 5px;margin-top:0;line-height:1.35}
+.platforms .mac {background:#fcfbf8b3;color:var(--ink)}
+.platforms .mac:hover {background:#e1ebe4;color:#173e34}
+.platforms small {font-size:12px;font-weight:400;letter-spacing:.02em}
+.caption.dual {line-height:1.9}
+.caption.dual strong {display:block;color:var(--ink);font-weight:600}
+.caption.dual a {font-size:inherit;text-decoration:underline;text-underline-offset:3px}
+.release .caution {margin-top:20px;font-size:14px;max-width:30em}
 .mirror {display:block;width:fit-content;color:var(--ink);margin-top:20px;font-size:14px}
-.history {display:block;width:fit-content;color:var(--muted);font-size:14px;margin-top:14px}
+.history,.feedback-jump {display:block;width:fit-content;color:var(--muted);font-size:14px;margin-top:14px}
 ol {padding-left:1.4em;margin:0 0 27px}
 li {margin-bottom:14px;padding-left:5px}
 li::marker {font-family:Georgia,serif;color:var(--ink)}
@@ -155,6 +165,11 @@ code,samp {font:14px/1.7 Consolas,monospace;overflow-wrap:anywhere}
 .instructions code,samp {display:block;padding:12px 14px;background:#fcfbf8b0;margin-bottom:12px}
 .instructions a {display:inline-block;padding:8px 0 20px;color:var(--ink)}
 .split>div {min-width:0}
+#feedback {scroll-margin-top:32px;margin-top:32px;max-width:25em}
+#feedback h3 {font-size:22px}
+#feedback a {display:inline-block;color:var(--ink);padding-block:9px;text-decoration:underline;text-underline-offset:4px}
+#feedback p {margin-top:10px;font-size:15px}
+#feedback span {white-space:nowrap}
 footer {border-top:1px solid var(--line);padding-block:25px 40px;font-size:14px;color:var(--muted)}
 footer .brand {font-size:24px;gap:9px;letter-spacing:-.8px}
 @media (max-width:1160px) {
@@ -233,6 +248,14 @@ footer .brand {font-size:24px;gap:9px;letter-spacing:-.8px}
   .text {font-size:13px}
   .caption {letter-spacing:-.02em}
   .chapters button {padding-inline:1px}
+}
+@media (max-width:1160px) {
+  .platforms {gap:9px}
+  .platforms .download {padding-inline:4px;gap:4px;font-size:15px}
+}
+@media (max-width:375px) {
+  .platforms .download {font-size:14px}
+  .platforms small {font-size:11px}
 }
 @media (prefers-reduced-motion:reduce) {
   html {scroll-behavior:auto}

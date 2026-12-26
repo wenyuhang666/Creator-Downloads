@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Creator 是为中文长篇小说设计的 Windows 本地写作工具。在应用内起书名，挑选字体和呼吸背景，离线写作、保存和备份。下载 v0.4.3 Windows x64 预览版。">
+  <meta name="description" content="Creator 是为中文长篇小说设计的本地写作工具。在书架导入书稿，预览分章后直接开写。离线写作，书稿留在本机。下载 Windows v0.4.5 · macOS v0.4.4 预览版。">
   <meta name="theme-color" content="#fcfbf8">
   <meta name="referrer" content="no-referrer">
-  <title>Creator 0.4.3 预览版 · 中文小说写作工具 | Windows 下载</title>
+  <title>Creator 预览版 · 中文小说写作工具 | Windows v0.4.5 · macOS v0.4.4 下载</title>
   <link rel="icon" href="./mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./screen.css?v=0.4.3">
-  <script src="./sample.js?v=0.4.3" defer></script>
+  <link rel="stylesheet" href="./screen.css?v=0.4.5">
+  <script src="./sample.js?v=0.4.5" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">跳到正文</a>
@@ -27,17 +27,22 @@
       <div class="lead">
         <p class="eyebrow">中文长篇小说创作工具</p>
         <h1>一章一章，<br>写完你的书<span>。</span></h1>
-        <p class="intro">挑一张喜欢的纸，写下第一章。<br>离线也能写，书稿和修订留在本机。</p>
 
-
-        <div class="actions">
-          <a class="download" href="https://github.com/wenyuhang666/Creator-Downloads/releases/download/v0.4.3/Creator-0.4.3-Windows-x64.zip" download="Creator-0.4.3-Windows-x64.zip">
-            <svg viewBox="0 0 22 22" width="20" height="20" aria-hidden="true" fill="currentColor"><path d="M1 3l8-1v8H1zm9.5-1.2L21 .4V10H10.5zM1 11.5h8v8L1 18.4zm9.5 0H21V21l-10.5-1.4z"/></svg>
-            下载 Windows 版
+        <p class="intro">在书架点「导入书稿」，预览分章。<br>打开第一章，换张喜欢的纸接着写。</p>
+        <div class="actions platforms">
+          <a class="download" href="https://github.com/wenyuhang666/Creator-Downloads/releases/download/v0.4.5/Creator-0.4.5-Windows-x64.zip" download="Creator-0.4.5-Windows-x64.zip" aria-label="下载 Windows x64 版 ZIP">
+            下载 Windows 版 <small>x64 · ZIP · 42.6 MiB</small>
           </a>
-          <a class="text" href="#download">校验与安装 <span aria-hidden="true">↘</span></a>
+          <a class="download mac" href="https://github.com/wenyuhang666/Creator-Downloads/releases/download/v0.4.4/Creator-0.4.4-macOS-Universal.dmg" download="Creator-0.4.4-macOS-Universal.dmg" aria-label="下载 macOS 通用版 DMG">
+            下载 macOS 版 <small>通用 · DMG · 53.5 MiB</small>
+          </a>
         </div>
-        <p class="caption">v0.4.3 预览版　·　x64　·　42.5 MiB　·　未签名</p>
+        <p class="caption dual"><strong>Windows v0.4.5 · macOS v0.4.4 预览版</strong>Windows 未签名 · Mac 未公证　<a class="text" href="#download">校验与安装 ↘</a><br>Mac 支持 Apple 芯片与 Intel</p>
+
+
+
+
+
       </div>
       <figure class="sample" aria-label="小说写作交互示意">
         <div id="window">
@@ -92,24 +97,25 @@
   </div>
   <section id="features" class="wrap features" aria-labelledby="features-heading">
 
-    <p class="eyebrow">v0.4.3 · Windows 实机截图</p>
-    <h2 id="features-heading">给故事起个名字，开始写。</h2>
+    <p class="eyebrow">Windows v0.4.4 实机截图</p>
+    <h2 id="features-heading">导入旧稿，接着写。</h2>
     <div class="screens">
       <div>
-        <a href="./book-0.4.3.png" target="_blank" rel="noopener" aria-label="在新标签页查看新建作品原图">
-          <img src="./book-0.4.3.png" width="1440" height="900" alt="Creator 书架中，新建作品的小窗已填入暂定书名《南风过境》。">
-          <span><strong>从暂定书名开始</strong>查看原图 ↗</span>
+        <a href="./book-0.4.4.png" target="_blank" rel="noopener" aria-label="在新标签页查看导入书稿原图">
+          <img src="./book-0.4.4.png" width="1440" height="900" alt="书架上的「导入书稿」窗口识别出《潮退之前》的 12 章，正在预览第一章《离岸》。">
+          <span><strong>先看分章，再建书</strong>查看原图 ↗</span>
         </a>
-        <p>在书架点「新建作品」，填好书名按回车。点「写第一章」，起好章名就能开写。以后想改书名，点目录上方的「…」就能改，章节和大纲都会保留。</p>
+        <p>在书架点「导入书稿」，选 TXT、Markdown 或 .creatorbook 文件，也可以粘贴文字。先预览分章，核对书名和章序。点「确认导入」就会新建作品，直接打开第一章。</p>
       </div>
       <div>
-        <a href="./paper-0.4.3.png" target="_blank" rel="noopener" aria-label="在新标签页查看专注写作原图">
-          <img src="./paper-0.4.3.png" width="1440" height="900" alt="素纸横线上的《潮退之前》第二章，写作背景面板选中了始终呼吸。">
+        <a href="./paper-0.4.4.png" target="_blank" rel="noopener" aria-label="在新标签页查看水墨背景下的专注写作原图">
+          <img src="./paper-0.4.4.png" width="1440" height="900" alt="专注写作中的第一章《离岸》，水墨群山和一轮淡红的太阳留在页边。">
           <span><strong>让页边轻轻呼吸</strong>查看原图 ↗</span>
         </a>
-        <p>选择素纸、水墨或摇滚。把「背景 → 呼吸」设为「始终」，打字时光影也在页边起伏。喜欢安静，可以只在停笔时开启，或完全关闭。横线跟着行距走。</p>
+        <p>打开「专注写作」，在「背景」里选水墨。把「呼吸」设为「始终」，打字时页边的光影也会缓缓起伏。想安静地写，可以选「停笔时」或「关闭」。</p>
       </div>
     </div>
+
 
 
 
@@ -186,40 +192,85 @@
   <div class="release" id="download">
     <section class="wrap split" aria-labelledby="release-heading">
       <div>
-        <p class="eyebrow">Windows x64 · v0.4.3</p>
+
+        <p class="eyebrow releases">Windows v0.4.5 · macOS v0.4.4 预览版</p>
         <h2 id="release-heading">下载与安装</h2>
-        <p>预览版 · ZIP · 42.5 MiB · 尚未签名</p>
-        <a class="download" href="https://github.com/wenyuhang666/Creator-Downloads/releases/download/v0.4.3/Creator-0.4.3-Windows-x64.zip" download="Creator-0.4.3-Windows-x64.zip">
-          <svg viewBox="0 0 22 22" width="20" height="20" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M11 2v12m-5-5 5 5 5-5M3 14v5h16v-5"/></svg>
-          下载 Creator 0.4.3
-        </a>
-        <a class="mirror" href="https://github.com/wenyuhang666/Creator-Downloads/releases/tag/v0.4.3" rel="noreferrer">GitHub 发布页 ↗</a>
+        <div class="platforms">
+          <a class="download" href="https://github.com/wenyuhang666/Creator-Downloads/releases/download/v0.4.5/Creator-0.4.5-Windows-x64.zip" download="Creator-0.4.5-Windows-x64.zip" aria-label="下载 Windows x64 版 ZIP">
+            下载 Windows 版 <small>x64 · ZIP · 42.6 MiB</small>
+          </a>
+          <a class="download mac" href="https://github.com/wenyuhang666/Creator-Downloads/releases/download/v0.4.4/Creator-0.4.4-macOS-Universal.dmg" download="Creator-0.4.4-macOS-Universal.dmg" aria-label="下载 macOS 通用版 DMG">
+            下载 macOS 版 <small>通用 · DMG · 53.5 MiB</small>
+          </a>
+        </div>
+        <p class="caution">Windows 版未签名。Mac 版未使用 Developer ID 签名，未经 Apple 公证，Gatekeeper 可能阻止打开。遇到系统警告，请先暂停并核对来源。</p>
+
+
+        <a class="mirror" href="https://github.com/wenyuhang666/Creator-Downloads/releases/tag/v0.4.5" rel="noreferrer">GitHub 发布页 ↗</a>
         <a class="history" href="https://github.com/wenyuhang666/Creator-Downloads/releases" rel="noreferrer">历史版本与下载记录 ↗</a>
+        <a class="feedback-jump" href="#feedback">邮件反馈 ↓</a>
       </div>
       <div class="instructions">
+
         <ol>
-          <li><b>核对来源与文件。</b>使用下方 SHA-256 核对 ZIP。遇到系统安全提示，请暂停并确认来源。</li>
-          <li><b>解压到独立文件夹。</b>升级前先下载书库备份，再退出旧版。各版本共用本机书库，请避免交替或同时运行。</li>
-          <li><b>双击 Creator.exe。</b>建议使用已安装 Edge 或 Chrome 的电脑。点「新建作品」即可开写。</li>
+          <li><b>先核对文件。</b>展开下方对应的 SHA-256 校验说明。升级前请下载一份书库备份，退出旧版，避免交替运行多个版本。</li>
+          <li><b>Windows x64。</b>将 ZIP 完整解压到独立文件夹，双击 Creator.exe。建议使用已安装 Edge 或 Chrome 的电脑。</li>
+          <li><b>macOS 通用版。</b>支持 macOS 15 及以上的 Apple 芯片与 Intel 机型。打开 DMG，将 Creator 拖入「应用程序」，推出磁盘映像。启动 Creator 后，Safari 会打开本机编辑器。</li>
         </ol>
+
+
         <details>
-          <summary>核对下载文件的 SHA-256</summary>
+          <summary>核对 Windows ZIP 的 SHA-256</summary>
           <p>在下载目录打开 PowerShell，运行下面的命令，将结果与此处的校验值逐位对照。</p>
-          <code>Get-FileHash -Algorithm SHA256 '.\Creator-0.4.3-Windows-x64.zip' | Format-List Hash</code>
-          <samp>3d01507620a2b7285af864323d03dc23bcf1e9c5d787d3d7c435952938217cec</samp>
-          <a href="https://github.com/wenyuhang666/Creator-Downloads/releases/download/v0.4.3/Creator-0.4.3-Windows-x64.zip.sha256" download="Creator-0.4.3-Windows-x64.zip.sha256">下载 .sha256 校验文件 ↓</a>
+          <code>Get-FileHash -Algorithm SHA256 '.\Creator-0.4.5-Windows-x64.zip' | Format-List Hash</code>
+          <samp>d5f666068c17b6bfaead0366e652fa876a629d29613504f311b2d4ed5a07df8f</samp>
+          <a href="https://github.com/wenyuhang666/Creator-Downloads/releases/download/v0.4.5/Creator-0.4.5-Windows-x64.zip.sha256" download="Creator-0.4.5-Windows-x64.zip.sha256">下载 Windows .sha256 校验文件 ↓</a>
         </details>
+
+        <details>
+          <summary>核对 macOS DMG 的 SHA-256</summary>
+          <p>在下载目录打开终端，运行下面的命令，将结果与此处的校验值逐位对照。</p>
+          <code>shasum -a 256 'Creator-0.4.4-macOS-Universal.dmg'</code>
+          <samp>95a12783d1cd33b91a233a60037f2c27cb8b049b1b2959505e353bc7dc63e4f7</samp>
+          <a href="https://github.com/wenyuhang666/Creator-Downloads/releases/download/v0.4.4/Creator-0.4.4-macOS-Universal.dmg.sha256" download="Creator-0.4.4-macOS-Universal.dmg.sha256">下载 macOS .sha256 校验文件 ↓</a>
+        </details>
+
       </div>
     </section>
   </div>
   <section id="faq" class="wrap split" aria-labelledby="faq-heading">
-    <h2 id="faq-heading">常见问题</h2>
+    <div>
+      <h2 id="faq-heading">常见问题</h2>
+
+      <section id="feedback" aria-labelledby="feedback-heading">
+        <h3 id="feedback-heading">邮件反馈</h3>
+        <a href="mailto:feedback@inftylink.com">feedback@inftylink.com</a>
+        <p><span>Windows 0.4.5</span> 可在书架打开「使用帮助 → 邮件反馈」，选择「复制地址」或「复制模板」。<span>Mac 0.4.4</span> 请直接使用外部邮件客户端。</p>
+        <p>请写明系统、版本和重现问题的步骤，核对后手动发送。Creator 不会自动发送邮件或上传反馈。请勿发送书稿、备份或密钥。</p>
+      </section>
+
+    </div>
     <div>
 
       <details>
-        <summary>第一次打开，怎样确认书稿已保存？</summary>
-        <p>先写几句样文，按 Ctrl+S。看到「已保存到本机」后退出，重开书架再核对。若保存失败，请保留当前窗口，先将刚写的段落另存到本机，再重试。压缩包的「开始使用.txt」和书架「使用帮助」都可以离线阅读。</p>
+        <summary>已有长篇小说，怎样直接导入新书？</summary>
+        <p>在书架点「导入书稿」，选取或拖入 TXT、Markdown、.creatorbook 分章稿。也可以从 Word 或 WPS 复制正文，点「粘贴文字」再「预览分章」。请保留原稿，核对书名、章序和正文后点「确认导入」。新书会直接打开第一章，同名作品仍各自独立。</p>
       </details>
+      <details>
+        <summary>章节分错了，或想追加到已有作品怎么办？</summary>
+        <p>让「第一章 夜雨」这样的章名独占一行。导入 Markdown 时也能识别标题。误分时可选「不拆章」。多选 TXT 或 Markdown 时，每个文件为一章。要追加到已有作品，请先打开作品，点书名旁的「…」再选「导入整本书」。</p>
+      </details>
+      <details>
+        <summary>为什么 Mac 版会打开 Safari？</summary>
+        <p>Creator 用 Safari 显示本机编辑器，书稿保存在这台 Mac 上。Mac 版未使用 Developer ID 签名，未经 Apple 公证。若 Gatekeeper 拦截，请先停止打开并核对下载来源和文件校验值。</p>
+      </details>
+      <details>
+        <summary>第一次打开，怎样确认书稿已保存？</summary>
+        <p>试写几句，在正文中按 Windows 的 Ctrl+S 或 Mac 的 ⌘S。看到「已保存到本机」后退出，重开书架核对。若保存失败，请保留窗口，将新写的段落另存到本机后再重试。书架的「使用帮助」可以离线阅读。</p>
+      </details>
+
+
+
       <details>
         <summary>开启呼吸后，为什么背景没有变化？</summary>
         <p>选择素纸、水墨或摇滚，调高浓度，选择「始终」并应用。动态光影只在页边显示，全宽或窄窗下可能没有留白。可试试「专注写作」与较窄的正文宽度。窗口失焦或系统减弱动效时会暂停。</p>
@@ -237,11 +288,11 @@
 
       <details>
         <summary>需要注册账号或联网吗？</summary>
-        <p>Windows 单机版可以离线写作，无需注册。AI 功能默认关闭。启用在线模型时，请先核对服务商、可能的费用以及将要发送的内容。</p>
+        <p>Windows 和 macOS 单机版可以离线写作，无需注册。AI 功能默认关闭。启用在线模型时，请先核对服务商、可能的费用以及将要发送的内容。</p>
       </details>
       <details>
         <summary>书稿在哪里？换电脑怎么办？</summary>
-        <p>书库位于 <code>%LOCALAPPDATA%\Creator\Library</code>。在「书架 → 书库备份」点「立即备份」，再点「下载所选备份」。将 .creator 文件带到新电脑，在空书库中试恢复，核对后确认恢复。</p>
+        <p>Windows 书库位于 <code>%LOCALAPPDATA%\Creator\Library</code>。Mac 书库位于 <code>~/Library/Application Support/Creator/Library</code>。在「书架 → 书库备份」点「立即备份」，再点「下载所选备份」。将 .creator 文件带到新电脑，在空书库中试恢复，核对后确认恢复。</p>
       </details>
       <details>
         <summary>自动备份能保留多少份？</summary>
@@ -251,10 +302,7 @@
         <summary>怎样查没回收的伏笔，或一件东西现在归谁？</summary>
         <p>在「创作工具 → 故事画布」切到「全书」。点「待回收的伏笔」查看未收尾的线索。点「查物品与人物状态」，输入“铜钥”，展开持有人记录即可按发生日回看变化和出处。结果来自已保存的卡片。</p>
       </details>
-      <details>
-        <summary>怎样把已有的长篇小说导进来？</summary>
-        <p>新建一本空书，在书名旁选择「导入整本书」。选择一个 TXT 文件，检查「第一章 夜雨」这样的章名行是否识别正确，预览后再确认。导入会追加到书末。想保留自定章名和空章，换电脑前可用「导出分章稿」，再从这里导入 .creatorbook。</p>
-      </details>
+
       <details>
         <summary>如何导出给编辑审阅的正文？</summary>
         <p>打开作品，在书名旁的菜单里选择「导出正文」，即可拿到按章节排列的 UTF-8 文本。需要带走修订、画布、设定和对话时，请使用书库备份。</p>
