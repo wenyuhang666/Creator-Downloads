@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Creator 是为中文长篇小说设计的 Windows 本地写作工具。离线写作，回看旧稿，整理人物、时间线和伏笔。下载 Windows x64 试用版。">
+  <meta name="theme-color" content="#fcfbf8">
+  <meta name="referrer" content="no-referrer">
+  <title>Creator · 中文小说写作工具 | Windows 下载</title>
+  <link rel="icon" href="./mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./screen.css">
+  <script src="./sample.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到正文</a>
+  <div class="cover" id="top">
+    <header class="wrap">
+      <a class="brand" href="#top"><img width="38" height="38" alt="" src="./mark.svg">Creator</a>
+      <nav aria-label="页面导航">
+        <a href="#features">写作工具</a>
+        <a href="#faq">常见问题</a>
+        <a class="jump" href="#download">下载与安装 <span aria-hidden="true">↓</span></a>
+      </nav>
+    </header>
+    <main id="main" class="wrap hero">
+      <div class="lead">
+        <p class="eyebrow">中文长篇小说创作工具</p>
+        <h1>一章一章，<br>写完你的书<span>。</span></h1>
+        <p class="intro">关掉网络，也能接着写。<br>正文、修订和人物线索都留在本机。</p>
+        <div class="actions">
+          <a class="download" href="https://github.com/wenyuhang666/Creator-Downloads/releases/download/v0.3.4/Creator-0.3.4-Windows-x64.zip" download="Creator-0.3.4-Windows-x64.zip">
+            <svg viewBox="0 0 22 22" width="20" height="20" aria-hidden="true" fill="currentColor"><path d="M1 3l8-1v8H1zm9.5-1.2L21 .4V10H10.5zM1 11.5h8v8L1 18.4zm9.5 0H21V21l-10.5-1.4z"/></svg>
+            下载 Windows 版
+          </a>
+          <a class="text" href="#download">校验与安装 <span aria-hidden="true">↘</span></a>
+        </div>
+        <p class="caption">v0.3.4 试用版　·　x64　·　42.3 MiB　·　未签名</p>
+      </div>
+      <figure class="sample" aria-label="小说写作交互示意">
+        <div id="window">
+          <div class="tools">
+            <strong>潮退之前</strong>
+            <button type="button" id="focus" aria-pressed="false" hidden>
+              <svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M2 7V2h5m6 0h5v5m0 6v5h-5m-6 0H2v-5M4 16l5-5m2-2 5-5"/></svg>
+              <span>专注写作</span>
+            </button>
+          </div>
+          <div class="workspace">
+            <div class="chapters" role="group" aria-label="示例目录" hidden>
+              <span>目录</span>
+              <button type="button" aria-pressed="false">第一章　离岸</button>
+              <button type="button" aria-pressed="true">第二章　潮声</button>
+              <button type="button" aria-pressed="false">第三章　归信</button>
+            </div>
+            <article aria-label="小说节选" aria-live="polite">
+              <section hidden>
+                <h2>第一章　离岸</h2>
+                <p>小船开出去半里，林舟才发现，来送行的那些人还站在岸边。</p>
+                <p>隔着一层薄雾，他看见母亲举起手里的蓝布包。那里面装着一封迟了二十年的信。</p>
+                <p>“船家，”他从座位上站起来，“劳驾回个头。”</p>
+              </section>
+              <section>
+                <h2>第二章　潮声</h2>
+                <p>天亮前，雾里有人喊他。「林舟！」</p>
+                <p>他循声望去。海峡那头，熄灭了整整十年的灯塔，竟在浓雾里一明一暗地闪着光。</p>
+                <p>三短，一长。</p>
+                <p>那是小时候，父亲喊他回家的暗号。</p>
+              </section>
+              <section hidden>
+                <h2>第三章　归信</h2>
+                <p>塔门没有上锁。林舟推开门，一阵潮湿的风从楼梯间涌出来。</p>
+                <p>桌上摊着一本航海日志，最后一行字墨迹未干。他低下头，一字一字地读。</p>
+                <p>“儿子，今天该轮到你来接我了。”</p>
+              </section>
+            </article>
+          </div>
+          <div class="status"><span>潮退之前　/　节选</span><span>预览模式</span></div>
+        </div>
+        <figcaption>
+          <span>写作界面示意</span>
+          <div class="palettes" aria-label="切换示例配色" role="group" hidden>
+            <button aria-pressed="true" data-skin="light" type="button">浅色</button>
+            <button aria-pressed="false" data-skin="paper" type="button">暖纸</button>
+            <button aria-pressed="false" data-skin="dark" type="button">深色</button>
+          </div>
+        </figcaption>
+      </figure>
+    </main>
+  </div>
+  <section id="features" class="wrap features" aria-labelledby="features-heading">
+    <h2 id="features-heading">从开篇，到定稿。</h2>
+    <div class="features-list">
+      <div>
+        <span aria-hidden="true">01</span>
+        <h3>写作时，只看正文</h3>
+        <p>在目录里起好章名，点「专注写作」收起侧栏。想看前几天的稿子，可以打开历史版本，先对照再恢复。</p>
+      </div>
+      <div>
+        <span aria-hidden="true">02</span>
+        <h3>改稿时，找回线索</h3>
+        <p>故事画布把人物、事件和伏笔连到原文。改写后找不到原句的卡片会列入「待核对」，方便逐条修正。</p>
+      </div>
+      <div>
+        <span aria-hidden="true">03</span>
+        <h3>收笔后，留份底稿</h3>
+        <p>自动备份保存已提交的书稿和修订。需要找回旧稿时，可以先试恢复，再把选中的作品正文另存为副本。</p>
+      </div>
+    </div>
+  </section>
+  <div class="release" id="download">
+    <section class="wrap split" aria-labelledby="release-heading">
+      <div>
+        <p class="eyebrow">Windows x64 · v0.3.4</p>
+        <h2 id="release-heading">下载与安装</h2>
+        <p>试用版 · ZIP · 42.3 MiB · 尚未签名</p>
+        <a class="download" href="https://github.com/wenyuhang666/Creator-Downloads/releases/download/v0.3.4/Creator-0.3.4-Windows-x64.zip" download="Creator-0.3.4-Windows-x64.zip">
+          <svg viewBox="0 0 22 22" width="20" height="20" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M11 2v12m-5-5 5 5 5-5M3 14v5h16v-5"/></svg>
+          下载 Creator 0.3.4
+        </a>
+        <a class="mirror" href="https://github.com/wenyuhang666/Creator-Downloads/releases/tag/v0.3.4" rel="noreferrer">GitHub 发布页 ↗</a>
+      </div>
+      <div class="instructions">
+        <ol>
+          <li><b>核对来源与文件。</b>使用下方 SHA-256 核对 ZIP。遇到系统安全提示，请暂停并确认来源。</li>
+          <li><b>解压到独立文件夹。</b>升级前先备份书库并退出旧版。新旧版本共用本机书库，请勿同时运行。</li>
+          <li><b>双击 Creator.exe。</b>建议使用已安装 Edge 或 Chrome 的电脑。点「新建作品」即可开写。</li>
+        </ol>
+        <details>
+          <summary>核对下载文件的 SHA-256</summary>
+          <p>在下载目录打开 PowerShell，运行下面的命令，将结果与此处的校验值逐位对照。</p>
+          <code>Get-FileHash -Algorithm SHA256 '.\Creator-0.3.4-Windows-x64.zip' | Format-List Hash</code>
+          <samp>81c12fcce1d1eee8ff86de69db180f4f37abfd85d049d9bce576193a892e6100</samp>
+          <a href="https://github.com/wenyuhang666/Creator-Downloads/releases/download/v0.3.4/Creator-0.3.4-Windows-x64.zip.sha256" download="Creator-0.3.4-Windows-x64.zip.sha256">下载 .sha256 校验文件 ↓</a>
+        </details>
+      </div>
+    </section>
+  </div>
+  <section id="faq" class="wrap split" aria-labelledby="faq-heading">
+    <h2 id="faq-heading">常见问题</h2>
+    <div>
+      <details>
+        <summary>需要注册账号或联网吗？</summary>
+        <p>Windows 单机版可以离线写作，无需注册。AI 功能默认关闭。启用在线模型时，请先核对服务商、可能的费用以及将要发送的内容。</p>
+      </details>
+      <details>
+        <summary>书稿在哪里？换电脑怎么办？</summary>
+        <p>书库位于 <code>%LOCALAPPDATA%\Creator\Library</code>。在「书架 → 书库备份」点「立即备份」，再点「下载所选备份」。将 .creator 文件带到新电脑，在空书库中试恢复，核对后确认恢复。</p>
+      </details>
+      <details>
+        <summary>自动备份能保留多少份？</summary>
+        <p>有改动时约每 15 分钟自动备份，保留最近 5 份自动备份和 3 份手动备份。备份只含已保存资料。备份文件没有加密，且与原稿位于同一磁盘，请另存一份到其他磁盘并妥善保管。</p>
+      </details>
+      <details>
+        <summary>怎样把已有的长篇小说导进来？</summary>
+        <p>新建一本空书，在书名旁选择「导入整本书」。选择一个 TXT 文件，检查「第一章 夜雨」这样的章名行是否识别正确，预览后再确认。导入会追加到书末。想保留自定章名和空章，换电脑前可用「导出分章稿」，再从这里导入 .creatorbook。</p>
+      </details>
+      <details>
+        <summary>如何导出给编辑审阅的正文？</summary>
+        <p>打开作品，在书名旁的菜单里选择「导出正文」，即可拿到按章节排列的 UTF-8 文本。需要带走修订、画布、设定和对话时，请使用书库备份。</p>
+      </details>
+    </div>
+  </section>
+  <footer class="wrap"><a class="brand" href="#top"><img width="28" height="28" alt="" src="./mark.svg">Creator</a><a href="#top">回到页首 ↑</a></footer>
+</body>
+</html>
