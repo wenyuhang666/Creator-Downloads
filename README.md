@@ -1,19 +1,26 @@
 # Creator · 中文小说写作工具
 
-[体验写作界面](https://wenyuhang666.github.io/Creator-Downloads/) · [所有版本](https://github.com/wenyuhang666/Creator-Downloads/releases)
+[官网与实机截图](https://wenyuhang666.github.io/Creator-Downloads/) · [免费素材包](https://wenyuhang666.github.io/Creator-Downloads/#materials) · [所有版本](https://github.com/wenyuhang666/Creator-Downloads/releases)
 
-## Windows x64 预览版 0.4.0
+## Windows x64 预览版 0.4.3
 
-[下载 ZIP（42.5 MiB）](https://github.com/wenyuhang666/Creator-Downloads/releases/download/v0.4.0/Creator-0.4.0-Windows-x64.zip) · [下载 SHA-256 校验文件](https://github.com/wenyuhang666/Creator-Downloads/releases/download/v0.4.0/Creator-0.4.0-Windows-x64.zip.sha256)
+[下载 ZIP（42.5 MiB）](https://github.com/wenyuhang666/Creator-Downloads/releases/download/v0.4.3/Creator-0.4.3-Windows-x64.zip) · [校验文件](https://github.com/wenyuhang666/Creator-Downloads/releases/download/v0.4.3/Creator-0.4.3-Windows-x64.zip.sha256)
 
-灵感库内置 64 张原创卡，覆盖修仙、悬疑、言情、科幻、奇幻、武侠、都市和通用写法。可筛选、搜索、抽取、复制，改好后存入本书设定库。
+### 开始写作
 
-打开「创作工具 → 灵感库 → 官网素材包」，点「下载到本机」可免费安装《山门欠了人间债》和《末班渡船失踪案》，各 8 张。也可在[官网素材包区](https://wenyuhang666.github.io/Creator-Downloads/#materials)下载文件，回到同一窗口点「导入素材包」。两包都装好后共 80 张。安装时核验文件，下载不发送书稿，安装后可离线阅读。原始素材包不随书库备份迁移，换机可重新下载。
+Windows x64 预览版，未签名。下载 `Creator-0.4.3-Windows-x64.zip`，核对校验值后完整解压，双击 `Creator.exe`。推荐使用装有 Edge 或 Chrome 的电脑。第一次使用请先用几段样文练习保存和恢复。压缩包里有《开始使用》和《使用说明》，书架上的「使用帮助」也能离线查看。
 
-「全书检查」在本机查找已保存章节中的重复段落，对照画布的伏笔、事件等，方便回到原文核对。报告仅供参考，改稿后请先保存，再重新检查。灵感库和全书检查都无需 AI。
+**从旧版升级前**，先保存正文，在「书架 → 书库备份」中点「立即备份」，再点「下载所选备份」。在另一块磁盘留一份，完全退出旧版后再打开新版。各版本共用本机书库，请避免同时或交替运行。备份为明文，请妥善保管。
 
-Windows x64 预览版，未签名。请先用样书试写。升级前在旧版备份书库并退出旧版，保留一份独立副本。各版共用本机书库，请勿同时或交替运行。核对 ZIP 的 SHA-256，解压到独立目录后运行 Creator.exe。建议安装 Edge 或 Chrome。
+### 这一版的变化
 
-ZIP SHA-256 为 `74717a10eb20debaa8b2ee9f2000cc30437974753d81a7274258517ae7731a57`。
+- 新建作品、改书名及删除确认都在应用里完成。输入暂定书名，按回车提交或 Esc 取消。
+- 「背景」提供素纸、水墨、摇滚和纯色。可选行间横线、页边格线。呼吸动效可以关闭、只在停笔时开启，或始终开启。系统减弱动效时保持静止。
+- 「排版」支持本机字体、字号、行距、段距、版心宽度与首行缩进。Tab 可插入真实制表符。
+- 修复删除当前章节后重复读取和快速切换菜单时点击受阻的问题。保留本地灵感库、免费素材包和全书检查。
 
-此仓库用于分发官网页面与试用版。包内使用说明和 Notices 目录提供操作指引、第三方许可与运行时重新构建说明。
+无需注册即可离线写作。AI 默认关闭，启用前请核对将发送的文字、服务商和费用。若保存失败，请先保留窗口，将未保存内容另存到本机，再按帮助说明处理。
+
+ZIP SHA-256 为 `3d01507620a2b7285af864323d03dc23bcf1e9c5d787d3d7c435952938217cec`。
+
+此仓库分发官网页面与桌面预览版。第三方许可与运行时重新构建说明见压缩包的 `Notices` 目录。

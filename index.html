@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Creator 是为中文长篇小说设计的 Windows 本地写作工具。离线写作，在灵感库挑选开篇，改稿时用全书检查核对重复段落和伏笔。下载 v0.4.0 Windows x64 预览版。">
+  <meta name="description" content="Creator 是为中文长篇小说设计的 Windows 本地写作工具。在应用内起书名，挑选字体和呼吸背景，离线写作、保存和备份。下载 v0.4.3 Windows x64 预览版。">
   <meta name="theme-color" content="#fcfbf8">
   <meta name="referrer" content="no-referrer">
-  <title>Creator 0.4.0 预览版 · 中文小说写作工具 | Windows 下载</title>
+  <title>Creator 0.4.3 预览版 · 中文小说写作工具 | Windows 下载</title>
   <link rel="icon" href="./mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./screen.css?v=0.4.0">
-  <script src="./sample.js?v=0.4.0" defer></script>
+  <link rel="stylesheet" href="./screen.css?v=0.4.3">
+  <script src="./sample.js?v=0.4.3" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">跳到正文</a>
@@ -27,16 +27,17 @@
       <div class="lead">
         <p class="eyebrow">中文长篇小说创作工具</p>
         <h1>一章一章，<br>写完你的书<span>。</span></h1>
-        <p class="intro">写不下去时，翻翻灵感库。<br>交稿前，在本机做一次全书检查。</p>
+        <p class="intro">挑一张喜欢的纸，写下第一章。<br>离线也能写，书稿和修订留在本机。</p>
+
 
         <div class="actions">
-          <a class="download" href="https://github.com/wenyuhang666/Creator-Downloads/releases/download/v0.4.0/Creator-0.4.0-Windows-x64.zip" download="Creator-0.4.0-Windows-x64.zip">
+          <a class="download" href="https://github.com/wenyuhang666/Creator-Downloads/releases/download/v0.4.3/Creator-0.4.3-Windows-x64.zip" download="Creator-0.4.3-Windows-x64.zip">
             <svg viewBox="0 0 22 22" width="20" height="20" aria-hidden="true" fill="currentColor"><path d="M1 3l8-1v8H1zm9.5-1.2L21 .4V10H10.5zM1 11.5h8v8L1 18.4zm9.5 0H21V21l-10.5-1.4z"/></svg>
             下载 Windows 版
           </a>
           <a class="text" href="#download">校验与安装 <span aria-hidden="true">↘</span></a>
         </div>
-        <p class="caption">v0.4.0 预览版　·　x64　·　42.5 MiB　·　未签名</p>
+        <p class="caption">v0.4.3 预览版　·　x64　·　42.5 MiB　·　未签名</p>
       </div>
       <figure class="sample" aria-label="小说写作交互示意">
         <div id="window">
@@ -76,7 +77,7 @@
               </section>
             </article>
           </div>
-          <div class="status"><span>潮退之前　/　节选</span><span>预览模式</span></div>
+          <div class="status"><span>潮退之前　/　节选</span><button id="breath" type="button" aria-pressed="false" hidden>呼吸背景</button><span>预览模式</span></div>
         </div>
         <figcaption>
           <span>写作界面示意</span>
@@ -91,31 +92,32 @@
   </div>
   <section id="features" class="wrap features" aria-labelledby="features-heading">
 
-    <p class="eyebrow">v0.4.0 · Windows 实机截图</p>
-    <h2 id="features-heading">从第一句，到最后一遍改稿。</h2>
+    <p class="eyebrow">v0.4.3 · Windows 实机截图</p>
+    <h2 id="features-heading">给故事起个名字，开始写。</h2>
     <div class="screens">
       <div>
-        <a href="./inspiration-0.4.0.png" target="_blank" rel="noopener" aria-label="在新标签页查看灵感库原图">
-          <img src="./inspiration-0.4.0.png" width="1440" height="900" alt="Creator 写作页右侧打开灵感库，正文和创作工具并排显示。">
-          <span><strong>灵感库</strong>查看原图 ↗</span>
+        <a href="./book-0.4.3.png" target="_blank" rel="noopener" aria-label="在新标签页查看新建作品原图">
+          <img src="./book-0.4.3.png" width="1440" height="900" alt="Creator 书架中，新建作品的小窗已填入暂定书名《南风过境》。">
+          <span><strong>从暂定书名开始</strong>查看原图 ↗</span>
         </a>
-        <p>内置 64 张灵感卡，离线也能翻。选个题材，挑一张开篇卡，看故事怎么分三步展开。喜欢的点子可以存入这本书的设定库。</p>
+        <p>在书架点「新建作品」，填好书名按回车。点「写第一章」，起好章名就能开写。以后想改书名，点目录上方的「…」就能改，章节和大纲都会保留。</p>
       </div>
       <div>
-        <a href="./check-0.4.0.png" target="_blank" rel="noopener" aria-label="在新标签页查看全书检查原图">
-          <img src="./check-0.4.0.png" width="1440" height="900" alt="Creator 写作页右侧打开全书检查，可以对照书稿复核线索。">
-          <span><strong>全书检查</strong>查看原图 ↗</span>
+        <a href="./paper-0.4.3.png" target="_blank" rel="noopener" aria-label="在新标签页查看专注写作原图">
+          <img src="./paper-0.4.3.png" width="1440" height="900" alt="素纸横线上的《潮退之前》第二章，写作背景面板选中了始终呼吸。">
+          <span><strong>让页边轻轻呼吸</strong>查看原图 ↗</span>
         </a>
-        <p>找出跨章重复的段落，核对画布里标记的伏笔和事件。改了一句，打开「改稿影响」，看看哪些章节和故事卡也值得再读。</p>
+        <p>选择素纸、水墨或摇滚。把「背景 → 呼吸」设为「始终」，打字时光影也在页边起伏。喜欢安静，可以只在停笔时开启，或完全关闭。横线跟着行距走。</p>
       </div>
     </div>
+
 
 
     <div class="features-list">
       <div>
         <span aria-hidden="true">01</span>
         <h3>写作时，只看正文</h3>
-        <p>在目录里起好章名，点「专注写作」收起侧栏。想看前几天的稿子，可以打开历史版本，先对照再恢复。</p>
+        <p>点「专注写作」收起侧栏。在「排版」选择字体、字号和行距。想看前几天的稿子，可以打开历史版本，先对照再恢复。</p>
       </div>
       <div>
         <span aria-hidden="true">02</span>
@@ -184,14 +186,14 @@
   <div class="release" id="download">
     <section class="wrap split" aria-labelledby="release-heading">
       <div>
-        <p class="eyebrow">Windows x64 · v0.4.0</p>
+        <p class="eyebrow">Windows x64 · v0.4.3</p>
         <h2 id="release-heading">下载与安装</h2>
         <p>预览版 · ZIP · 42.5 MiB · 尚未签名</p>
-        <a class="download" href="https://github.com/wenyuhang666/Creator-Downloads/releases/download/v0.4.0/Creator-0.4.0-Windows-x64.zip" download="Creator-0.4.0-Windows-x64.zip">
+        <a class="download" href="https://github.com/wenyuhang666/Creator-Downloads/releases/download/v0.4.3/Creator-0.4.3-Windows-x64.zip" download="Creator-0.4.3-Windows-x64.zip">
           <svg viewBox="0 0 22 22" width="20" height="20" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M11 2v12m-5-5 5 5 5-5M3 14v5h16v-5"/></svg>
-          下载 Creator 0.4.0
+          下载 Creator 0.4.3
         </a>
-        <a class="mirror" href="https://github.com/wenyuhang666/Creator-Downloads/releases/tag/v0.4.0" rel="noreferrer">GitHub 发布页 ↗</a>
+        <a class="mirror" href="https://github.com/wenyuhang666/Creator-Downloads/releases/tag/v0.4.3" rel="noreferrer">GitHub 发布页 ↗</a>
         <a class="history" href="https://github.com/wenyuhang666/Creator-Downloads/releases" rel="noreferrer">历史版本与下载记录 ↗</a>
       </div>
       <div class="instructions">
@@ -203,9 +205,9 @@
         <details>
           <summary>核对下载文件的 SHA-256</summary>
           <p>在下载目录打开 PowerShell，运行下面的命令，将结果与此处的校验值逐位对照。</p>
-          <code>Get-FileHash -Algorithm SHA256 '.\Creator-0.4.0-Windows-x64.zip' | Format-List Hash</code>
-          <samp>74717a10eb20debaa8b2ee9f2000cc30437974753d81a7274258517ae7731a57</samp>
-          <a href="https://github.com/wenyuhang666/Creator-Downloads/releases/download/v0.4.0/Creator-0.4.0-Windows-x64.zip.sha256" download="Creator-0.4.0-Windows-x64.zip.sha256">下载 .sha256 校验文件 ↓</a>
+          <code>Get-FileHash -Algorithm SHA256 '.\Creator-0.4.3-Windows-x64.zip' | Format-List Hash</code>
+          <samp>3d01507620a2b7285af864323d03dc23bcf1e9c5d787d3d7c435952938217cec</samp>
+          <a href="https://github.com/wenyuhang666/Creator-Downloads/releases/download/v0.4.3/Creator-0.4.3-Windows-x64.zip.sha256" download="Creator-0.4.3-Windows-x64.zip.sha256">下载 .sha256 校验文件 ↓</a>
         </details>
       </div>
     </section>
@@ -213,6 +215,16 @@
   <section id="faq" class="wrap split" aria-labelledby="faq-heading">
     <h2 id="faq-heading">常见问题</h2>
     <div>
+
+      <details>
+        <summary>第一次打开，怎样确认书稿已保存？</summary>
+        <p>先写几句样文，按 Ctrl+S。看到「已保存到本机」后退出，重开书架再核对。若保存失败，请保留当前窗口，先将刚写的段落另存到本机，再重试。压缩包的「开始使用.txt」和书架「使用帮助」都可以离线阅读。</p>
+      </details>
+      <details>
+        <summary>开启呼吸后，为什么背景没有变化？</summary>
+        <p>选择素纸、水墨或摇滚，调高浓度，选择「始终」并应用。动态光影只在页边显示，全宽或窄窗下可能没有留白。可试试「专注写作」与较窄的正文宽度。窗口失焦或系统减弱动效时会暂停。</p>
+      </details>
+
 
       <details>
         <summary>全书检查能查到什么？</summary>

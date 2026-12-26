@@ -75,6 +75,24 @@ article h2 {font-size:1.32em;font-weight:600;margin:0 0 1.05em}
 article p {line-height:1.95;text-indent:2em;letter-spacing:.035em;margin-top:.5em}
 article p:last-child:after {display:inline-block;content:"";width:1.5px;height:1.05em;vertical-align:-.12em;background:var(--accent)}
 .status {color:var(--note);border-top:1px solid var(--rule);padding:10px 1.5em;font-size:12px}
+#breath {display:inline-flex;align-items:center;gap:6px;padding:8px 6px;margin:-7px 0;border-radius:6px;white-space:nowrap}
+#breath::before {content:"";width:9px;height:9px;border-radius:50%;border:1px solid currentColor}
+#breath[aria-pressed=true] {background:var(--active);color:var(--accent)}
+#breath[aria-pressed=true]::before {background:currentColor}
+#window[data-breath] article {position:relative}
+#window[data-breath] article::before {
+  position:absolute;content:"";pointer-events:none;inset:0;opacity:.1;
+  background:radial-gradient(ellipse 23px 66% at 0% 52%,var(--accent),transparent),
+    radial-gradient(ellipse 23px 60% at 100% 40%,var(--accent),transparent);
+}
+@media (prefers-reduced-motion:no-preference) {
+  #window[data-breath] article::before {animation:margin-light 9s ease-in-out infinite alternate}
+}
+@keyframes margin-light {from {opacity:.035} to {opacity:.26}}
+@media(max-width:480px) {
+  .status:has(#breath)>span:last-child {display:none}
+  footer.wrap {flex-wrap:wrap;gap:12px}
+}
 figcaption {font-size:13px;color:#3c554b;gap:8px;padding-top:13px}
 .palettes {gap:7px}
 .palettes button {gap:7px;padding:7px 10px;border-radius:5px;border:1px solid transparent}

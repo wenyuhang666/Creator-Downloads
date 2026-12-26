@@ -3,6 +3,14 @@
   const chapters = document.querySelector(".chapters")
   const palettes = document.querySelector(".palettes")
   const focus = document.querySelector("#focus")
+  const breath = document.querySelector("#breath")
+  if (breath) {
+    breath.hidden = false
+    breath.addEventListener("click", () => {
+      const enabled = frame.toggleAttribute("data-breath")
+      breath.setAttribute("aria-pressed", String(enabled))
+    })
+  }
   const sections = Array.from(frame.querySelectorAll("article section"))
   function select(group, action) {
     const buttons = Array.from(group.querySelectorAll("button"))
