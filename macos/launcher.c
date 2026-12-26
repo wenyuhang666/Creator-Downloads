@@ -27,6 +27,7 @@ int main(int argc, char **argv) {
         execv(engine, argv);
         return 1;
     }
+    if (argc > 1 && !strncmp(argv[1], "--test-", 7)) return 2;
     char *const args[] = {engine, NULL};
     pid_t pid;
     posix_spawnattr_t attributes;

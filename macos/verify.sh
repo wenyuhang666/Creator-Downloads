@@ -15,9 +15,15 @@ hdiutil detach -quiet "$mount"
 trap - EXIT
 codesign --verify --strict --deep "$app"
 bin="$app/Contents/MacOS"
-lipo -verify_arch arm64 x86_64 "$bin/Creator"
-lipo -verify_arch arm64 "$bin/Creator-arm64"
-lipo -verify_arch x86_64 "$bin/Creator-x64"
+lipo "$bin/Creator" -verify_arch arm64 x86_64
+lipo "$bin/Creator-arm64" -verify_arch arm64
+lipo "$bin/Creator-x64" -verify_arch x86_64
+if [[ "$#" -eq 1 ]]; then
+  case "$1" in
+    *-intel) [[ "$(uname -m)" = x86_64 ]] ;;
+    *) [[ "$(uname -m)" = arm64 ]] ;;
+  esac
+fi
 echo "Running on $(uname -m) / macOS $(sw_vers -productVersion)"
 node macos/smoke.mjs "$bin/Creator"
 # LaunchServices smoke belongs only on a disposable GitHub-hosted Mac.
