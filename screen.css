@@ -96,12 +96,32 @@ figcaption {font-size:13px;color:#3c554b;gap:8px;padding-top:13px}
 .features-list span {display:block;color:#7d5e49;font:italic 23px/1.4 Georgia,serif;padding-bottom:9px;border-bottom:1px solid #cdd6cb}
 .features-list h3 {font-size:clamp(21px,1.8vw,26px);margin:22px 0 13px}
 .features-list p,.screens p,.split p,li {font-size:16px;color:var(--muted);line-height:1.94;text-wrap:pretty}
+.materials {border-top:1px solid var(--line);align-items:start}
+.materials .eyebrow {font-size:14px;color:var(--ink)}
+.materials h2 {margin:10px 0 20px}
+.pack-intro p:not(.eyebrow) {max-width:23em;margin-top:14px}
+.volume {
+  display:grid;
+  grid-template-columns:clamp(94px,8.5vw,122px) minmax(0,1fr);
+  align-items:center;
+  gap:clamp(22px,2.6vw,38px);
+  color:var(--text)
+}
+.volume+.volume {margin-top:30px;padding-top:30px;border-top:1px solid var(--line)}
+.binding {display:block;width:100%;border-radius:2px 5px 5px 2px;box-shadow:1px 2px 2px #13261c24,2px 11px 15px -9px #172b2259}
+.volume div>span {color:var(--muted);font-size:14px;letter-spacing:.12em}
+.volume h3 {font-size:clamp(22px,2vw,29px);margin:6px 0}
+.volume p {max-width:26em;line-height:1.8}
+.volume strong {display:inline-flex;align-items:center;gap:8px;padding-block:10px 2px;font-size:15px;color:var(--ink)}
+.volume strong span {font-size:20px;line-height:1}
+.volume:hover strong,.history:hover {text-decoration:underline;text-underline-offset:5px}
 .release {background:#eaf0e9}
 .split {display:grid;grid-template-columns: .8fr 1.2fr;gap:7%}
 .release h2 {margin:10px 0 14px}
 .release .eyebrow {color:var(--ink);font-size:14px}
 .release .download {margin-top:29px}
 .mirror {display:block;width:fit-content;color:var(--ink);margin-top:20px;font-size:14px}
+.history {display:block;width:fit-content;color:var(--muted);font-size:14px;margin-top:14px}
 ol {padding-left:1.4em;margin:0 0 27px}
 li {margin-bottom:14px;padding-left:5px}
 li::marker {font-family:Georgia,serif;color:var(--ink)}
@@ -142,6 +162,7 @@ footer .brand {font-size:24px;gap:9px;letter-spacing:-.8px}
   .palettes button {background:#fcfbf8b3}
   .chapters {flex-basis:23%}
   .split {gap:28px}
+  .pack-intro p:not(.eyebrow),.volume p {max-width:34em}
 }
 @media (max-width:690px) {
   header {height:68px}
@@ -149,6 +170,7 @@ footer .brand {font-size:24px;gap:9px;letter-spacing:-.8px}
   .brand img {width:29px;height:29px}
   nav {gap:14px;font-size:14px}
   nav a[href="#faq"] {display:none}
+  nav:has(.materials-link) a[href="#features"] {display:none}
   .hero {padding:49px 0 92px;gap:38px}
   .cover:before {background-size:auto 19%;background-position:37% 100%}
   .eyebrow {font-size:13px;gap:9px}
@@ -177,10 +199,17 @@ footer .brand {font-size:24px;gap:9px;letter-spacing:-.8px}
   summary {font-size:16px}
   .release .eyebrow {font-size:12px}
   .split p,li {font-size:15px}
+  .materials .eyebrow {font-size:13px}
+  .volume {grid-template-columns:clamp(68px,21vw,94px) minmax(0,1fr);gap:18px;align-items:start}
+  .volume h3 {font-size:21px}
+  .volume p {font-size:14px}
+  .volume+.volume {margin-top:22px;padding-top:22px}
+  .volume div>span {font-size:13px}
+  .binding {margin-top:4px}
 }
 @media (max-width:375px) {
   .wrap {width:92%}
-  nav a:not(.jump){display:none}
+  nav a:not(.jump):not(.materials-link){display:none}
   .actions {gap:11px}
   .actions .download {padding-inline:12px}
   .text {font-size:13px}

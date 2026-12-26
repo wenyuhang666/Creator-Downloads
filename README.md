@@ -2,30 +2,18 @@
 
 [体验写作界面](https://wenyuhang666.github.io/Creator-Downloads/) · [所有版本](https://github.com/wenyuhang666/Creator-Downloads/releases)
 
-## Windows x64 艺术预览版 0.3.6
+## Windows x64 预览版 0.4.0
 
-[下载 ZIP（42.4 MiB）](https://github.com/wenyuhang666/Creator-Downloads/releases/download/v0.3.6/Creator-0.3.6-Windows-x64.zip) · [下载 SHA-256 校验文件](https://github.com/wenyuhang666/Creator-Downloads/releases/download/v0.3.6/Creator-0.3.6-Windows-x64.zip.sha256)
+[下载 ZIP（42.5 MiB）](https://github.com/wenyuhang666/Creator-Downloads/releases/download/v0.4.0/Creator-0.4.0-Windows-x64.zip) · [下载 SHA-256 校验文件](https://github.com/wenyuhang666/Creator-Downloads/releases/download/v0.4.0/Creator-0.4.0-Windows-x64.zip.sha256)
 
-Creator 0.3.6 是 Windows x64 本地写作预览版。基础写作可离线使用，无需注册。在线 AI 默认关闭，使用时需自行配置模型密钥，服务商可能按用量收费。
+灵感库内置 64 张原创卡，覆盖修仙、悬疑、言情、科幻、奇幻、武侠、都市和通用写法。可筛选、搜索、抽取、复制，改好后存入本书设定库。
 
-## 这次更新
+打开「创作工具 → 灵感库 → 官网素材包」，点「下载到本机」可免费安装《山门欠了人间债》和《末班渡船失踪案》，各 8 张。也可在[官网素材包区](https://wenyuhang666.github.io/Creator-Downloads/#materials)下载文件，回到同一窗口点「导入素材包」。两包都装好后共 80 张。安装时核验文件，下载不发送书稿，安装后可离线阅读。原始素材包不随书库备份迁移，换机可重新下载。
 
-- 日间和月夜书架，目录用书签标出当前章。点正文上方的章名可直接改名，按 Enter 保存。
-- 点「设置 → 写作排版」试选宋体、黑体或楷体，调整字号和行距。专注模式也能从调色盘进入。排版只改变本机显示。
-- 按 Ctrl+K 搜章名或序号。点左下角字数查看段落统计，或为本次写作设置每章目标。
-- 画布在窗口缩小时自动适配。快速添加大纲场景后，切换到概要输入框可直接继续输入。
-- AI 助手发送前可检查资料范围，收到建议后可以对照原文。相同请求在满足复用条件时可直接使用原结果，减少重复调用。
+「全书检查」在本机查找已保存章节中的重复段落，对照画布的伏笔、事件等，方便回到原文核对。报告仅供参考，改稿后请先保存，再重新检查。灵感库和全书检查都无需 AI。
 
-## 安装与升级
+Windows x64 预览版，未签名。请先用样书试写。升级前在旧版备份书库并退出旧版，保留一份独立副本。各版共用本机书库，请勿同时或交替运行。核对 ZIP 的 SHA-256，解压到独立目录后运行 Creator.exe。建议安装 Edge 或 Chrome。
 
-下载 ZIP 和同名 .sha256 文件，核对 SHA-256 后解压，双击 Creator.exe。建议使用已安装 Edge 或 Chrome 的 Windows 电脑。本版未进行代码签名，遇到系统安全提示请暂停并核实来源。
-
-**旧版用户请先在书架做整库备份，保留异盘副本，退出旧版再启动新版。** 同一 Windows 账户的不同版本共用书库。请先用副本试写，勿把试用版作为唯一副本。
-
-ZIP SHA-256
-
-```text
-90cf702752bcc08d29e5ad9e8d84262567faf5d243e44688a4db8a55aba170e3
-```
+ZIP SHA-256 为 `74717a10eb20debaa8b2ee9f2000cc30437974753d81a7274258517ae7731a57`。
 
 此仓库用于分发官网页面与试用版。包内使用说明和 Notices 目录提供操作指引、第三方许可与运行时重新构建说明。
