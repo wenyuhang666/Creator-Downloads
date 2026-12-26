@@ -1,0 +1,8 @@
+Creator 0.4.4 macOS Universal preview
+The Notices directory includes the runtime-independent application program and license notices.
+Build inputs and instructions are in the macos folder of https://github.com/wenyuhang666/Creator-Downloads .
+On macOS use Xcode command line tools, Node 22, sharp 0.34.5 and a compatible Bun (built with 1.3.10).
+Run bash macos/package.sh at the repository root. To relink with a modified Bun runtime, use your
+rebuilt Bun for each matching native architecture and compile Creator.mjs.txt renamed to Creator.mjs.
+The local ad-hoc signature is for code integrity only. This preview has no Developer ID or notarization.
+Runtime source and license: https://github.com/oven-sh/bun/tree/bun-v1.3.10 and Bun-LICENSE.md.
