@@ -20,3 +20,19 @@ lipo -verify_arch arm64 "$bin/Creator-arm64"
 lipo -verify_arch x86_64 "$bin/Creator-x64"
 echo "Running on $(uname -m) / macOS $(sw_vers -productVersion)"
 node macos/smoke.mjs "$bin/Creator"
+# LaunchServices smoke belongs only on a disposable GitHub-hosted Mac.
+# No test on a developer's machine should open the owner's actual library.
+if [[ "${GITHUB_ACTIONS:-}" = true && "${RUNNER_ENVIRONMENT:-}" = github-hosted ]]; then
+  library="$HOME/Library/Application Support/Creator/Library"
+  [[ ! -e "$library" ]]
+  open -n -W "$app"
+  for attempt in {1..40}; do
+    if [[ -s "$library/library.sqlite" ]] && pgrep -x Safari >/dev/null; then break; fi
+    sleep 1
+  done
+  sleep 2
+  [[ -s "$library/library.sqlite" && "$(stat -f %Lp "$library")" = 700 ]]
+  pgrep -x Safari >/dev/null
+  pgrep -x 'Creator-(arm64|x64)' >/dev/null
+  echo "PASS LaunchServices, Safari process, private local library, detached engine"
+fi

@@ -29,5 +29,11 @@ int main(int argc, char **argv) {
     }
     char *const args[] = {engine, NULL};
     pid_t pid;
-    return posix_spawn(&pid, engine, NULL, NULL, args, environ) == 0 ? 0 : 1;
+    posix_spawnattr_t attributes;
+    if (posix_spawnattr_init(&attributes) != 0) return 1;
+    int failed = posix_spawnattr_setflags(&attributes, POSIX_SPAWN_SETPGROUP) ||
+                 posix_spawnattr_setpgroup(&attributes, 0) ||
+                 posix_spawn(&pid, engine, NULL, &attributes, args, environ);
+    posix_spawnattr_destroy(&attributes);
+    return failed;
 }
