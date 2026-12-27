@@ -4,12 +4,12 @@
 
 | 系统 | 下载 | SHA-256 |
 | --- | --- | --- |
-| Windows x64 | [0.4.7 ZIP](https://github.com/wenyuhang666/Creator-Downloads/releases/download/v0.4.7/Creator-0.4.7-Windows-x64.zip) | [校验文件](https://github.com/wenyuhang666/Creator-Downloads/releases/download/v0.4.7/Creator-0.4.7-Windows-x64.zip.sha256) |
+| Windows x64 | [0.4.10 ZIP](https://github.com/wenyuhang666/Creator-Downloads/releases/download/v0.4.10/Creator-0.4.10-Windows-x64.zip) | [校验文件](https://github.com/wenyuhang666/Creator-Downloads/releases/download/v0.4.10/Creator-0.4.10-Windows-x64.zip.sha256) |
 | macOS 15 及以上，Apple 芯片与 Intel | [0.4.4 通用 DMG](https://github.com/wenyuhang666/Creator-Downloads/releases/download/v0.4.4/Creator-0.4.4-macOS-Universal.dmg) | [校验文件](https://github.com/wenyuhang666/Creator-Downloads/releases/download/v0.4.4/Creator-0.4.4-macOS-Universal.dmg.sha256) |
 
-### Windows 0.4.7 · 书稿保护与自动更新
+### Windows 0.4.10 · 章节快照与最新稿保护
 
-本版在打开书库前检查数据库及写入日志，下载备份时核对完整性。若章节还有与正文不同的应急草稿，删除前会提示先处理草稿。
+Windows 每章自动保存最新稿，并保留一份本机 TXT。改稿前点「快照 → 保存快照」，每章最多 10 份，替换最早一份前会请你确认。恢复快照会替换当前正文。升级前请先处理应急稿，下载整库备份到其他磁盘。
 
 0.4.6.1 及更早版本请先手动升级一次。从 0.4.7 起默认在后台检查并下载 Windows 更新，验证更新清单的签名和文件摘要。等书稿保存、备份完成并关闭所有窗口后，下一次打开原程序时生效。可在「书架 → 使用帮助」关闭或手动检查。更新时不上传书稿或密钥，断网仍可写作。
 
@@ -25,14 +25,14 @@ Mac 用户请下载 [0.4.4 通用版](https://github.com/wenyuhang666/Creator-Do
 
 ### Windows 安装
 
-Windows x64 预览版，尚未做 Windows 代码签名。下载 `Creator-0.4.7-Windows-x64.zip`，核对校验值后完整解压，双击 `Creator.exe`。推荐使用装有 Edge 或 Chrome 的电脑。第一次使用请先用几段样文练习保存和恢复。压缩包里有《开始使用》和《使用说明》，书架上的「使用帮助」也能离线查看。
+Windows x64 预览版，尚未做 Windows 代码签名。下载 `Creator-0.4.10-Windows-x64.zip`，核对校验值后完整解压，双击 `Creator.exe`。推荐使用装有 Edge 或 Chrome 的电脑。第一次使用请先用几段样文练习保存和恢复。压缩包里有《开始使用》和《使用说明》，书架上的「使用帮助」也能离线查看。
 
 **从旧版升级前**，先保存正文，在「书架 → 书库备份」中点「立即备份」，再点「下载所选备份」。在另一块磁盘留一份，完全退出旧版后再打开新版。各版本共用本机书库，请避免同时或交替运行。备份为明文，请妥善保管。
 
 ### 继续写作
 
 - 新建作品、改书名及删除确认都在应用里完成。输入暂定书名，按回车提交或 Esc 取消。
-- 「背景」提供素纸、水墨、摇滚和纯色。可选行间横线、页边格线。呼吸动效可以关闭、只在停笔时开启，或始终开启。系统减弱动效时保持静止。
+- 「背景」提供素纸、水墨、摇滚和纯色。可选横线、方格或页边格。呼吸动效可以关闭、只在停笔时开启，或始终开启。系统减弱动效时保持静止。
 - 「排版」支持本机字体、字号、行距、段距、版心宽度与首行缩进。Tab 可插入真实制表符。
 - 修复删除当前章节后重复读取和快速切换菜单时点击受阻的问题。保留本地灵感库、免费素材包和全书检查。
 
