@@ -4,10 +4,12 @@
 
 | 系统 | 下载 | SHA-256 |
 | --- | --- | --- |
-| Windows x64 | [0.4.10 ZIP](https://github.com/wenyuhang666/Creator-Downloads/releases/download/v0.4.10/Creator-0.4.10-Windows-x64.zip) | [校验文件](https://github.com/wenyuhang666/Creator-Downloads/releases/download/v0.4.10/Creator-0.4.10-Windows-x64.zip.sha256) |
+| Windows x64 | [0.4.11 ZIP](https://github.com/wenyuhang666/Creator-Downloads/releases/download/v0.4.11/Creator-0.4.11-Windows-x64.zip) | [校验文件](https://github.com/wenyuhang666/Creator-Downloads/releases/download/v0.4.11/Creator-0.4.11-Windows-x64.zip.sha256) |
 | macOS 15 及以上，Apple 芯片与 Intel | [0.4.4 通用 DMG](https://github.com/wenyuhang666/Creator-Downloads/releases/download/v0.4.4/Creator-0.4.4-macOS-Universal.dmg) | [校验文件](https://github.com/wenyuhang666/Creator-Downloads/releases/download/v0.4.4/Creator-0.4.4-macOS-Universal.dmg.sha256) |
 
-### Windows 0.4.10 · 章节快照与最新稿保护
+### Windows 0.4.11 · 修复书内导入文稿
+
+空书页和作品菜单的「导入文稿」现在可以直接选文件。单个 TXT 或 Markdown 可以按章名分章，多选时按文件名排序，每个文件一章。.creatorbook 分章稿请单独选择。核对预览后再确认，章节追加到本书末尾。要选整个 TXT 文件夹，点书名旁「…」里的「导入文件夹」。要新建作品，仍可在书架点「导入书稿」。
 
 Windows 每章自动保存最新稿，并保留一份本机 TXT。改稿前点「快照 → 保存快照」，每章最多 10 份，替换最早一份前会请你确认。恢复快照会替换当前正文。升级前请先处理应急稿，下载整库备份到其他磁盘。
 
@@ -25,7 +27,7 @@ Mac 用户请下载 [0.4.4 通用版](https://github.com/wenyuhang666/Creator-Do
 
 ### Windows 安装
 
-Windows x64 预览版，尚未做 Windows 代码签名。下载 `Creator-0.4.10-Windows-x64.zip`，核对校验值后完整解压，双击 `Creator.exe`。推荐使用装有 Edge 或 Chrome 的电脑。第一次使用请先用几段样文练习保存和恢复。压缩包里有《开始使用》和《使用说明》，书架上的「使用帮助」也能离线查看。
+Windows x64 预览版，尚未做 Windows 代码签名。下载 `Creator-0.4.11-Windows-x64.zip`，核对校验值后完整解压，双击 `Creator.exe`。推荐使用装有 Edge 或 Chrome 的电脑。第一次使用请先用几段样文练习保存和恢复。压缩包里有《开始使用》和《使用说明》，书架上的「使用帮助」也能离线查看。
 
 **从旧版升级前**，先保存正文，在「书架 → 书库备份」中点「立即备份」，再点「下载所选备份」。在另一块磁盘留一份，完全退出旧版后再打开新版。各版本共用本机书库，请避免同时或交替运行。备份为明文，请妥善保管。
 
